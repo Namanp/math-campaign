@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "description": "Curated honors undergraduate math curriculum with Math 55-equivalent core; not Harvard accreditation.",
+  "courses": [
+    {
+      "id": "foundations",
+      "title": "Proofs, Sets & Mathematical Language",
+      "tier": "core",
+      "weight": 6,
+      "modules": [
+        {
+          "id": "logic",
+          "title": "Logic, quantifiers & proofs",
+          "weight": 2
+        },
+        {
+          "id": "sets",
+          "title": "Sets, functions & relations",
+          "weight": 2
+        },
+        {
+          "id": "cardinality",
+          "title": "Countability & cardinality",
+          "weight": 2
+        },
+        {
+          "id": "induction",
+          "title": "Induction & recursion",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "linear-algebra",
+      "title": "Honors Linear & Multilinear Algebra",
+      "tier": "math55",
+      "weight": 12,
+      "modules": [
+        {
+          "id": "spaces",
+          "title": "Vector spaces & linear maps",
+          "weight": 2
+        },
+        {
+          "id": "canonical",
+          "title": "Eigenstructure & canonical forms",
+          "weight": 3
+        },
+        {
+          "id": "inner",
+          "title": "Inner products & spectral theory",
+          "weight": 3
+        },
+        {
+          "id": "bilinear",
+          "title": "Bilinear/quadratic forms",
+          "weight": 2
+        },
+        {
+          "id": "tensor",
+          "title": "Multilinear algebra",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "id": "algebra",
+      "title": "Honors Abstract Algebra & Galois Theory",
+      "tier": "math55",
+      "weight": 12,
+      "modules": [
+        {
+          "id": "groups",
+          "title": "Groups, homomorphisms & quotients",
+          "weight": 2
+        },
+        {
+          "id": "actions",
+          "title": "Group actions, conjugation & counting",
+          "weight": 3
+        },
+        {
+          "id": "sylow",
+          "title": "Sylow theory & group structure",
+          "weight": 3
+        },
+        {
+          "id": "rings",
+          "title": "Rings, ideals & factorization",
+          "weight": 3
+        },
+        {
+          "id": "fields",
+          "title": "Field extensions & separability",
+          "weight": 3
+        },
+        {
+          "id": "galois",
+          "title": "Galois correspondence & radicals",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "Honors Real Analysis & Multivariable Calculus",
+      "tier": "math55",
+      "weight": 14,
+      "modules": [
+        {
+          "id": "real",
+          "title": "Real number completeness",
+          "weight": 2
+        },
+        {
+          "id": "metric",
+          "title": "Metric spaces & compactness",
+          "weight": 3
+        },
+        {
+          "id": "onevar",
+          "title": "Differentiation & Riemann integration",
+          "weight": 3
+        },
+        {
+          "id": "uniform",
+          "title": "Sequences and spaces of functions",
+          "weight": 3
+        },
+        {
+          "id": "multivar",
+          "title": "Differential calculus in R\u207f",
+          "weight": 3
+        },
+        {
+          "id": "forms",
+          "title": "Differential forms & Stokes",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "id": "topology",
+      "title": "Point-set & Introductory Algebraic Topology",
+      "tier": "math55",
+      "weight": 10,
+      "modules": [
+        {
+          "id": "spaces",
+          "title": "Topological spaces, bases & products",
+          "weight": 2
+        },
+        {
+          "id": "compact",
+          "title": "Compactness & separation",
+          "weight": 3
+        },
+        {
+          "id": "fundgrp",
+          "title": "Fundamental group",
+          "weight": 4
+        },
+        {
+          "id": "cover",
+          "title": "Covering spaces",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "id": "complex",
+      "title": "Honors Complex Analysis",
+      "tier": "math55",
+      "weight": 10,
+      "modules": [
+        {
+          "id": "analytic",
+          "title": "Holomorphic functions",
+          "weight": 3
+        },
+        {
+          "id": "integral",
+          "title": "Cauchy theory & residues",
+          "weight": 4
+        },
+        {
+          "id": "global",
+          "title": "Zeros, poles & mapping",
+          "weight": 3
+        },
+        {
+          "id": "continuation",
+          "title": "Analytic continuation & applications",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": "Differential Geometry & Manifolds",
+      "tier": "honors",
+      "weight": 8,
+      "modules": [
+        {
+          "id": "curves",
+          "title": "Curves, surfaces, curvature",
+          "weight": 2
+        },
+        {
+          "id": "manifolds",
+          "title": "Manifolds and tangent spaces",
+          "weight": 3
+        },
+        {
+          "id": "forms",
+          "title": "Forms, integration and topology",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "id": "discrete",
+      "title": "Honors Discrete Math & Combinatorics",
+      "tier": "honors",
+      "weight": 7,
+      "modules": [
+        {
+          "id": "count",
+          "title": "Bijective counting & inclusion\u2013exclusion",
+          "weight": 2
+        },
+        {
+          "id": "gen",
+          "title": "Generating functions & recurrences",
+          "weight": 3
+        },
+        {
+          "id": "graphs",
+          "title": "Graphs, matchings & extremal reasoning",
+          "weight": 3
+        },
+        {
+          "id": "probmethod",
+          "title": "Probabilistic method",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "id": "number-theory",
+      "title": "Honors Elementary Number Theory",
+      "tier": "honors",
+      "weight": 7,
+      "modules": [
+        {
+          "id": "cong",
+          "title": "Congruences and CRT",
+          "weight": 2
+        },
+        {
+          "id": "residues",
+          "title": "Quadratic residues & reciprocity",
+          "weight": 4
+        },
+        {
+          "id": "diophantine",
+          "title": "Diophantine equations & arithmetic functions",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "id": "ode-pde",
+      "title": "Differential Equations & PDEs",
+      "tier": "honors",
+      "weight": 9,
+      "modules": [
+        {
+          "id": "ode",
+          "title": "ODE existence and dynamics",
+          "weight": 3
+        },
+        {
+          "id": "fourier",
+          "title": "Fourier series and transforms",
+          "weight": 3
+        },
+        {
+          "id": "heat",
+          "title": "Heat equation and diffusion",
+          "weight": 4
+        },
+        {
+          "id": "waves",
+          "title": "Wave and Laplace equations",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "id": "measure",
+      "title": "Measure Theory",
+      "tier": "honors",
+      "weight": 9,
+      "modules": [
+        {
+          "id": "sigma",
+          "title": "Sigma-algebras & measures",
+          "weight": 3
+        },
+        {
+          "id": "integral",
+          "title": "Lebesgue integration & convergence",
+          "weight": 4
+        },
+        {
+          "id": "product",
+          "title": "Product measures & Lp",
+          "weight": 3
+        },
+        {
+          "id": "rn",
+          "title": "Signed measures & Radon\u2013Nikodym",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "id": "probability",
+      "title": "Honors Probability & Statistics",
+      "tier": "honors",
+      "weight": 11,
+      "modules": [
+        {
+          "id": "elementary",
+          "title": "Combinatorics, conditioning & expectation",
+          "weight": 3
+        },
+        {
+          "id": "mprob",
+          "title": "Measure-theoretic probability",
+          "weight": 4
+        },
+        {
+          "id": "limits",
+          "title": "Limit theorems",
+          "weight": 4
+        },
+        {
+          "id": "stat",
+          "title": "Statistical inference",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "id": "optimization",
+      "title": "Optimization, Numerical Analysis & Applied Linear Algebra",
+      "tier": "honors",
+      "weight": 7,
+      "modules": [
+        {
+          "id": "convex",
+          "title": "Convexity and optimality",
+          "weight": 3
+        },
+        {
+          "id": "numeric",
+          "title": "Conditioning, stability, linear solvers",
+          "weight": 3
+        },
+        {
+          "id": "monte",
+          "title": "Monte Carlo and simulation",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "id": "logic",
+      "title": "Mathematical Logic & Computability",
+      "tier": "honors",
+      "weight": 8,
+      "modules": [
+        {
+          "id": "prop",
+          "title": "Syntax, semantics and proof systems",
+          "weight": 2
+        },
+        {
+          "id": "first",
+          "title": "First-order logic & completeness",
+          "weight": 4
+        },
+        {
+          "id": "computability",
+          "title": "Computability and diagonalization",
+          "weight": 3
+        },
+        {
+          "id": "godel",
+          "title": "Incompleteness",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "id": "stochastic",
+      "title": "Stochastic Processes & Mathematical Finance",
+      "tier": "extension",
+      "weight": 8,
+      "modules": [
+        {
+          "id": "brownian",
+          "title": "Brownian motion & martingales",
+          "weight": 3
+        },
+        {
+          "id": "ito",
+          "title": "It\u00f4 calculus",
+          "weight": 4
+        },
+        {
+          "id": "sde",
+          "title": "SDEs and measure change",
+          "weight": 4
+        },
+        {
+          "id": "bs",
+          "title": "Black\u2013Scholes & pricing",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}
