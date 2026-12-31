@@ -13,6 +13,34 @@ The training unit is an arc (a coherent cluster of topics), not a fixed week or 
 5. **Assessment:** freeze the problem set/conditions before attempting; no hidden hints, solutions, answer keys or AI assistance. Record independent work, assistance if any, essential reasoning and gaps. Evaluate against the rubric; explain after submission. Provide a targeted repair and fresh equivalent assessment if necessary. Never reuse a coached problem as independent evidence.
 6. **Retention:** use delayed checks and cumulative exams to verify old ideas. Review not-yet-mastered topics via local pending checks; the existing CLI schedules level 4/5 reviews at roughly 1, 7, 30 days (then repeats at 30 unless overridden). Missed reviews indicate stale evidence, not automatic failure. Failed recall calls for remediation and honest reassessment. Maintain the schedule across islands; prioritize a manageable mix, not every overdue item each day.
 
+## Depth by stage
+
+| Depth | Evidence | Expected |
+| --- | --- | --- |
+| Recall | State the definition or theorem; give an example and a non-example | While reading |
+| Application | Use it on standard textbook exercises | Before moving to the next topic |
+| Deep understanding | Reconstruct key proofs, vary hypotheses, solve unfamiliar problems | By the midterm, after dedicated preparation |
+
+Recall plus application is enough for readiness. Do not demand deep understanding
+during first exposure; offer to park deeper questions, and let the learner choose
+to pursue them. This schedules depth; it does not change the rubric's levels.
+
+## Diagnostic conditions
+
+- Label a diagnostic before it starts; state its purpose and number of questions.
+- Until the learner submits or stops, give only definitions and clarification of
+  the prompt: no hints, no signals about correctness. Struggle is expected.
+- Test recall and routine application, not hard or clever proofs.
+- If the learner asks for help, say that continuing makes it guided practice and
+  let them choose before hinting.
+
+## Calibrating difficulty
+
+Choose practice and diagnostic problems by comparison with problems assigned in
+real courses using the primary text, and published difficulty estimates where
+available. Problems treated there as challenge or optional material are optional
+here. The island plan lists the sources used.
+
 ## Assessment forms
 
 | Form | Conditions | Goal |

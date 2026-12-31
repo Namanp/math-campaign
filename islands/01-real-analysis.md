@@ -7,7 +7,7 @@ Supplement with Pugh for geometric and metric-space intuition, and other exposit
 
 ## Log Pose
 
-Start with Chapter 1, real number completeness. Prior study suggests some familiarity, but no mastery is assumed. First adventure: understand the least-upper-bound axiom, Archimedean property, rational density, and why any two complete ordered fields are isomorphic as ordered fields. Offer a short diagnostic and select what to skip. The uniqueness theorem is worth guiding, not necessarily spending days reconstructing every arithmetic axiom. If advanced constructions distract from the objective, record them for later. Do not reveal the key argument before an independent attempt.
+Start with Chapter 1, real number completeness. Prior study suggests some familiarity, but no mastery is assumed. First adventure: understand the least-upper-bound axiom, Archimedean property, and rational density. Offer a short diagnostic and select what to skip. The uniqueness theorem is an optional challenge (see Difficulty calibration). If advanced constructions distract from the objective, record them for later. Do not reveal the key argument before an independent attempt.
 
 ## Arcs and benchmarks
 
@@ -21,6 +21,21 @@ Adapt the scope and timing with the learner. Each arc has exploration, targeted 
 | IV — Higher dimensions and bridges | Ch. 9–11: functions of several variables, differential forms, Lebesgue theory | Linear approximation, inverse/implicit function theorems, forms and Stokes. Ch. 11 is a bridge to measure theory; survey its motivation and selected results without implying clearance of the separate measure course. Advanced cumulative final. |
 
 Prefer mixed unfamiliar problems: for example, a problem whose solution uses compactness and convergence without naming either. Do not publish the actual assessment tasks until exam time. Before each checkpoint, jointly agree on readiness, prep period, independent conditions, scope, and whether to include a separate deep problem set or oral defense.
+
+## Difficulty calibration
+
+Compare problem choices with courses that assign Rudin's exercises:
+
+- UC San Diego Math 140A, Fall 2022 (weekly lists): https://math.ucsd.edu/~bseward/140a_fall22/
+- University of Oregon Math 413/513 (weekly lists): https://pages.uoregon.edu/math/syllabi/syllabi2013-2014/Math%20400%20-%20500%20Analysis/M413,513-Generic-Syllabus.html
+- G. Bergman, supplements to Rudin's exercises, with difficulty estimates 1-5: https://math.berkeley.edu/~gbergman/ug.hndts/m104_Rudin_exs.pdf
+
+Bergman's 1-3 are easier/typical/harder for a non-honors class, 2-4 the same for
+an honors class, and 5 is a challenge problem. Use 1-2 for diagnostics and first
+practice, 3 for later practice, and 3-4 for midterm preparation. Uniqueness of the
+real field is rated 5: treat it as optional, not as placement or Arc I core work.
+
+Starter set: Ch. 1 #1, 4, 5; Ch. 2 #8, 9, 10, 12, 16, 20 (all rated 1-2).
 
 ## Mapping to existing catalog
 
