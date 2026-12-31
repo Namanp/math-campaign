@@ -3,3 +3,6 @@ __pycache__/
 state/.lock
 state/checkpoints/
 state/*.tmp
+
+# Private voyage journals (never publish without explicit approval)
+/campaign-local/

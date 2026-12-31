@@ -31,3 +31,17 @@ Independent proof + adversarial counterexample/edge case + teach-back and succes
 ## Course capstone
 
 Use mixed, unfamiliar questions (at least one from every module). Grade the central reasoning. Capstone clearance is distinct from percentage and requires an explicit log entry. If evidence is inconclusive, ask a narrow follow-up instead of guessing.
+
+## Applying the rubric in the campaign
+
+Follow [the training protocol](protocol.md). A readiness decision permits progression
+but is not a level change. Mark an independent level 4 with review pending until
+delayed recall is demonstrated; only count it as durable for island clearance
+after successful delayed evidence. A level 5 always requires delayed verification.
+
+A cumulative assessment can provide different types of evidence across several
+modules. Map each task to the actual objectives it checks; do not grant the whole
+module from one isolated success. Keep the existing requirement for a fresh course
+capstone; cumulative midterms and finals are training checkpoints, not automatic
+course clearances. Assisted tasks may inform remediation, never satisfy the
+independent evidence requirement. Record limitations explicitly.

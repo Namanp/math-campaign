@@ -109,7 +109,7 @@
       "modules": [
         {
           "id": "real",
-          "title": "Real number completeness",
+          "title": "Real completeness, sequences & series",
           "weight": 2
         },
         {
