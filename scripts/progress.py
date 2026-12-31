@@ -230,7 +230,18 @@ def status(cat, state):
     total = sum(c['weight'] for c in included)
     score = sum(c['weight'] * percent(state, c) / 100 for c in included)
     print('Math Campaign |', state['run_id'])
-    print(f'Honors campaign verified progress: {score/total*100:.1f}% (verified proficiency, not credits)')
+    print('Mission: original mathematical contribution (curriculum is an early milestone)')
+    print(f'Honors curriculum proficiency estimate: {score/total*100:.1f}% (includes provisional levels; not credits)')
+    assessed = sum(level_of(state, c['id'], m['id']) > 0 for c in included for m in c['modules'])
+    independent = sum(level_of(state, c['id'], m['id']) >= 4 for c in included for m in c['modules'])
+    modules = sum(len(c['modules']) for c in included)
+    pending = sum(
+        level_of(state, c['id'], m['id']) >= 4
+        and state['modules'][c['id']][m['id']].get('review_stage', 0) == 0
+        for c in included for m in c['modules']
+    )
+    print(f'Assessed modules: {assessed}/{modules}; independently demonstrated (4/5): {independent}/{modules}')
+    print(f'Independent modules without a recorded review-stage advance: {pending} (confirm delayed evidence in journal)')
     for c in cat['courses']:
         value = percent(state, c)
         filled = min(20, round(value / 5))

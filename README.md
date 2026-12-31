@@ -1,17 +1,34 @@
-# Math Campaign — a Git-backed mathematical education game
+# Math Campaign — a voyage toward original mathematics
 
-**Goal:** attain the *substantive mathematical proficiency* associated with a strong Math 55 student, then extend to a broad honors undergraduate curriculum. This is not Harvard enrollment, equivalency credit, or an exact replica of a particular semester.
+**Mission:** become a mathematician capable of solving a problem humanity has not solved and make an original, meaningful mathematical contribution. See [MISSION.md](MISSION.md) and [CONSTITUTION.md](CONSTITUTION.md).
 
-## Design
+Train for independent reasoning, not textbook completion. Explore one island at a time, learn locally, practice cumulatively, assess independently, and retain indefinitely. The existing Math 55-equivalent benchmark is an early self-study milestone, not Harvard enrollment, certification, or the end of the voyage.
 
-- One reusable tutor: `skills/math-campaign/SKILL.md`.
-- One syllabus per course in `syllabi/`; each contains text suggestions, learning goals, sample proof checks, capstone criteria.
-- `catalog.json` is the structured source for module IDs, course weights, tiers.
-- `state/progress.json` is the canonical LOCAL save file. `state/assessment-log.jsonl` is an append-only evidence journal.
-- `scripts/progress.py` is the small, dependency-free state utility (Python 3.10+).
-- Keep Git history as your save slots. No background sync. Editing local state never pushes it.
+## Start or resume
 
-## First playthrough
+The current island is [Real Analysis](islands/01-real-analysis.md), with Baby Rudin as the primary textbook. Start with Chapter 1; a focused diagnostic should determine what needs work. In a persistent checkout:
+
+```bash
+python3 scripts/voyage.py init
+python3 scripts/voyage.py status
+python3 scripts/progress.py show analysis
+```
+
+Tell the agent **"Resume the math campaign"**. It should follow `AGENTS.md` and the Navigator skill. Ask ordinary mathematical questions along the way; the Navigator will answer, guide, explain or defer depending on learning value. Say "field book" to record a useful insight, "friction" to flag a problem, or "improve" to invoke the Architect.
+
+## How it works
+
+- [Navigator](skills/math-campaign/SKILL.md): adaptive tutoring, independent assessment and pacing.
+- [Field Book](field-book/README.md): sparse mathematical insights and connections, in the most natural form.
+- [Training protocol](assessments/protocol.md) and [rubric](assessments/rubric.md): readiness to move forward is not the same as verified mastery. Prepare for cumulative midterms/finals, solve novel problems independently, and revisit earlier material.
+- [Architect](skills/architect/SKILL.md) and [improvement workflow](improvement/README.md): detect friction, make low-risk adaptations and propose evidence-guided improvements.
+- [Roadmap](ROADMAP.md), `catalog.json` and `syllabi/`: the map of possible islands and module IDs. No need to plan the whole journey.
+- `campaign-local/`: Git-ignored living route, Field Book, deferred questions, training journal and friction log. The init command creates missing files without overwriting existing ones. The agent updates them locally; privately back up this directory to keep it across machines or sessions.
+- `state/progress.json`: existing canonical mastery ratings; `state/assessment-log.jsonl`: append-only evidence journal. Use `scripts/progress.py` (Python 3.10+ on a POSIX system) for rating updates, checkpoints and recovery.
+
+**Privacy:** this upstream repository is public. The existing tracked progress files may become sensitive as you study; committing/pushing them exposes their contents. New personal notes are ignored by Git by default. Keep real study evidence in a private checkout/backup, and review any commit contents before explicitly approving remote publication. No background sync or automatic commits.
+
+## Mastery CLI reference
 
 ```bash
 python3 scripts/progress.py status
@@ -20,7 +37,7 @@ python3 scripts/progress.py set analysis metric 3 --note 'Provisional diagnostic
 python3 scripts/progress.py status
 ```
 
-A tutor should use the *assessment protocol* before entering 4 or 5. The CLI refuses mastery levels 4/5 unless evidence is explicitly supplied via `--evidence` (not a substitute for honest evaluation). For example:
+The Navigator must use the [assessment protocol](assessments/protocol.md) before entering 4 or 5; when retention is still pending, say so. The CLI refuses mastery levels 4/5 unless evidence is explicitly supplied via `--evidence` (not a substitute for honest evaluation). For example:
 
 ```bash
 python3 scripts/progress.py set algebra actions 4 --note 'Reconstructed orbit-stabilizer and solved novel action problem' --source oral --evidence 'unprompted proof + new example, 2027-01-09'
@@ -56,41 +73,35 @@ remains auditable. Copy local checkpoints to another disk for disk-loss protecti
 
 ## Git save points
 
-```bash
-git add .
-git commit -m 'Initialize math campaign'
-# Optional: create a PRIVATE empty repository, then add its URL as a remote.
-```
+Local saves happen immediately; committing or pushing requires explicit approval.
+Keep the progress and assessment log together when creating a private backup or
+an approved Git save point. Do not publish personal journals by accident; make
+the upstream private or use a separate private backup if you want synchronized
+personal data. `git status --short` and `git diff` before any approved commit.
+Never use a blanket `git add .` for study data.
 
-Agent commits and remote pushes require your explicit approval.
+For rollback use a named CLI checkpoint and inspect its summary before confirming.
+For Git history inspect the log/diff first and keep a local checkpoint before any
+restoration. The voyage notes are separate from progress CLI checkpoints: back up
+`campaign-local/` privately; restoring a rating checkpoint does not rewind notes.
 
-**Save local:** progress CLI writes the state immediately. **Save to remote after approval:**
-
-```bash
-git add state/
-git commit -m 'save: complete metric compactness checkpoint'
-git push
-```
-
-For local rollback, use a named CLI checkpoint and restore above. Inspect the
-checkpoint summary before confirming. For Git history, inspect git log and git
-diff first; keep a local checkpoint before any Git restoration.
-
-**Start a new campaign without destroying history:** create a local checkpoint,
-then run python3 scripts/progress.py new-run --confirm. The old assessment log
-remains and the new run gets a new ID. Commit only with approval.
+To begin a new run without destroying historical evidence, create a checkpoint
+and use `python3 scripts/progress.py new-run --confirm`. The old assessment log
+remains and the new run receives a new ID. This does not reset personal notes.
 
 ## Current placement — provisional
 
-- Abstract algebra: studied through group actions/conjugation; skill not yet verified at level 4. Syllabi include additional group theory, rings, field theory, Galois.
-- Real analysis: begin with Pugh metric spaces, especially compactness and equivalence of definitions; previous diagnostic demonstrated knowledge of supremum and Dedekind cuts, but unfamiliarity with compactness/closedness definitions on demand.
-- Everything else is **unassessed**, not necessarily unknown.
+Real Analysis is the active island, starting at Chapter 1 of Rudin. Prior
+familiarity with completeness and metric spaces is context, not scored mastery.
+Algebra study through group actions/conjugation remains a placement note for
+a future island. Everything unassessed is unknown to the system, not necessarily
+unknown to the learner. See [the island plan](islands/01-real-analysis.md).
 
 ## Targets
 
-**Phase I — Math 55-equivalent core:** linear algebra, abstract algebra (through Galois for personal target), analysis, topology, complex analysis; see `docs/math55-benchmark.md`.
-
-**Phase II — full honors undergraduate campaign:** proofs, discrete mathematics, number theory, geometry, differential equations, measure theory, probability, optimization/numerics, logic. The stochastic finance course is a post-undergraduate expansion. This curriculum is intentionally broader than Math 55.
+The initial undergraduate benchmark and elective syllabus are described in
+[ROADMAP.md](ROADMAP.md). The path beyond them will be discovered through
+training and increasingly serious mathematical work.
 
 ## Credit
 

@@ -1,17 +1,14 @@
-# The Mathematical Completionist — campaign roadmap
+# The voyage
 
-**Level 1: Math 55-equivalent core.** Prove mastery in honors linear/multilinear algebra, group/ring/field/Galois algebra, real/multivariable analysis, point-set/algebraic topology, complex analysis. Finish integrative capstone in `docs/math55-benchmark.md`. A realistic route is analysis first (Pugh metric spaces), while revisiting algebra group actions. The ordering is adaptive, not fixed.
+The destination is the [mission](MISSION.md): original mathematical contribution. The current curriculum is a map of possible islands, not the whole journey.
 
-**Level 2: Honors undergraduate completion.** Strengthen proofs and combinatorics; add number theory, geometry/manifolds, ODE/PDE, measure theory, probability/statistics, optimization/numerics, mathematical logic. There is no universally agreed complete undergraduate syllabus; this is an ambitious broad survey with proof-based depth.
+- **Current island:** [Real Analysis](islands/01-real-analysis.md), using Rudin as the primary resource. Begin with a focused placement check of real number completeness. Continue through cumulative arcs, retaining earlier topics.
+- **Foundations milestone:** the Math 55-equivalent core (honors linear/multilinear algebra, abstract algebra including Galois, analysis, topology, complex analysis), culminating in the integrative benchmark in `docs/math55-benchmark.md`.
+- **Broader undergraduate options:** proofs and combinatorics, number theory, geometry, ODE/PDE, measure, probability/statistics, optimization/numerics, logic. Stochastic calculus/Black–Scholes remains an optional extension after measure and probability. No universally agreed "complete" undergraduate syllabus exists; explore themes as they become useful.
+- **Graduate depth and research apprenticeship:** choose areas after the foundations, learn from graduate texts and mathematicians, read papers and investigate open questions. The research frontier is not a percentage on the undergraduate catalog.
 
-**Postgame: Stochastic calculus/Black–Scholes.** Complete measure theory and probability first, then Brownian motion, martingales, Itô calculus, SDEs, Feynman–Kac and risk-neutral pricing.
+## Log Pose rule
 
-## Important caveat about progress percentages
+One primary island at a time. Make short detours when worthwhile; record deferred questions and reasons. Prioritize a coherent adventure and choose the next island at a natural checkpoint based on prerequisites, evidence and curiosity. The learner may override recommendations.
 
-Course % is the **weighted fraction of assessed proficiency**, not literal fractions of pages or Harvard credit. Level 0 means "not assessed". You can jump ahead by passing diagnostics, but only reliable independent evidence leads to levels 4–5. Course clearance is gated by all modules reaching 4 and a mixed capstone, not merely a high aggregate percentage. You may finish a semester's readings without clearing the course.
-
-## Proposed first quests
-
-- `analysis/metric`: connected/compact/complete spaces; equivalence of compactness definitions and counterexamples.
-- `algebra/actions`: orbit-stabilizer, conjugation and class equation, then Sylow theorems.
-- Later complete a full Math 55-style mixed diagnostic to place prior linear algebra, topology and complex analysis knowledge.
+The existing catalog weights estimate assessed progress within that finite curriculum, not lifetime capability or official credit. Readiness to advance, independent mastery, delayed retention and course clearance are distinct. Progress may be uneven, and review may reveal gaps without invalidating the value of the journey.
